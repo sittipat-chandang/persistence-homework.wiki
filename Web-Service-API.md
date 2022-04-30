@@ -91,3 +91,26 @@ Example response:
     ]
 }
 ```
+## [DELETE] /api/records/delete
+Delete a birth/death record.
+Example request:
+```
+{
+    "period": 2005,
+    "region": "Northland region",
+    "type": "birth"
+}
+```
+Example response:
+```
+{
+    "status": "Birth record deleted!",
+    "metadata": [
+        {
+            "period": 2005,
+            "region": "Northland region",
+            "count": 1985
+        }
+    ]
+}
+```
