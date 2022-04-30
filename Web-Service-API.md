@@ -66,6 +66,7 @@ Example response:
         }
     ]
 }
+```
 ## [PATCH] /api/records/update
 Update a birth/death record.
 Example request:
@@ -89,3 +90,4 @@ Example response:
         }
     ]
 }
+```
