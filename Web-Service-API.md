@@ -15,3 +15,31 @@ This API allows the user to lookup, add, edit, and delete birth or death records
 | 405 | The URL does not support the request method provided. | 
 | 422 | Semantics error, although the request is fine. |
 
+# Endpoints
+This part covers all of the available endpoints.
+## [GET] /api/records
+Returns all records, birth and death.
+Response example:
+```
+{
+	result: [
+		{
+			id: 1,
+			period: 2005,
+			region: "Northland region",
+			births: 2067,
+			deaths: 1167
+		},
+		{
+			id: 2,
+			period: 2005,
+			region: "Auckland region",
+			births: 20745,
+			deaths: 6873
+		},
+		.
+		.   And so on...
+		.
+	]
+}
+```
