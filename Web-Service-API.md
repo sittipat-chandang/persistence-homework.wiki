@@ -12,4 +12,6 @@ This API allows the user to lookup, add, edit, and delete birth or death records
 | 200 | Request successful.  |
 | 400 | The request is formatted wrong.  |
 | 404 | Can not find the resource requested. |
+| 405 | The URL does not support the request method provided. | 
+| 422 | Semantics error, although the request is fine. |
 
