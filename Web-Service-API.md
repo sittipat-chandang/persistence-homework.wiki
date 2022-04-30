@@ -20,9 +20,9 @@ This part covers all of the available endpoints.
 ## [GET] /api/records
 Returns all records, birth and death.
 Response example:
-```
+```JSON
 {
-	result: [
+	"result": [
 		{
 			id: 1,
 			period: 2005,
