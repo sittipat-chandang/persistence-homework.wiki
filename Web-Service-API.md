@@ -22,24 +22,70 @@ Returns all records, birth and death.
 Response example:
 ```
 {
-	"result": [
-		{
-			"id": 1,
-			"period": 2005,
-			"region": "Northland region",
-			"births": 2067,
-			"deaths": 1167
-		},
-		{
-			"id": 2,
-			"period": 2005,
-			"region": "Auckland region",
-			"births": 20745,
-			"deaths": 6873
-		},
+    "result": [
+        {
+            "id": 1,
+            "period": 2005,
+            "region": "Northland region",
+            "births": 2067,
+            "deaths": 1167
+        },
+        {
+            "id": 2,
+            "period": 2005,
+            "region": "Auckland region",
+            "births": 20745,
+            "deaths": 6873
+        },
 		.
 		.   And so on...
 		.
-	]
+    ]
 }
 ```
+## [POST] /api/records/create
+Add a new birth or death record.
+Example request:
+```
+{
+    "period": 2022,
+    "region": "Auckland region",
+    "count": 123,
+    "type": "birth"
+}
+```
+Example response:
+```
+{
+    "status": "Birth record created!",
+    "metadata": [
+        {
+            "period": 2022,
+            "region": "Auckland region",
+            "count": 123
+        }
+    ]
+}
+## [PATCH] /api/records/update
+Update a birth/death record.
+Example request:
+```
+{
+    "period": 2005,
+    "region": "Northland region",
+    "count": 1985,
+    "type": "death"
+}
+```
+Example response:
+```
+{
+    "status": "Death record updated!",
+    "metadata": [
+        {
+            "period": 2005,
+            "region": "Northland region",
+            "count": 1985
+        }
+    ]
+}
