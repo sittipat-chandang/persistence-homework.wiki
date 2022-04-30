@@ -4,7 +4,7 @@ This page contains information about this program's web service API.
 This API allows the user to lookup, add, edit, and delete birth or death records. It is located in the `/api` path.
 
 # Common Components
-* The API mainly accepts and sends requests in the form of JSON format.
+* The API only accepts and sends requests in the form of JSON format. Sending anything other than a JSON formatted request would result in a `400` error.
 * Most common response codes when using this API are:
 
 | Code  | Description |
